@@ -1,0 +1,22 @@
+.menu ul{
+  list-style: none;
+  display: none;
+ 
+}
+.menu .title {
+  cursor: pointer; 
+  font-size: 20px;
+}
+.menu .title::before{
+  content: '▶';
+  font-size: 20px;
+  color: #2cb52c;
+}
+.menu.open .title::before{
+  content: '▼';
+  font-size: 20px;
+  color: #2cb52c;
+}
+.menu.open ul{
+  display: block;
+}
